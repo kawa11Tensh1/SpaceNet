@@ -6,7 +6,7 @@
 
 # Template
 /classification.ipynb
-/classification_image_full.ipynb
+/classification_spacenet_full.ipynb
 
 # Python и Jupyter
 .ipynb_checkpoints/
@@ -23,3 +23,4 @@ venv/
 # Summary
 /summary.md
 /Classification.docx
+/SpaceNet.pdf
