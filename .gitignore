@@ -5,8 +5,8 @@
 /spacenet_dinov2_small_features.npz
 
 # Template
-/image_classification.ipynb
-/spacenet_full.ipynb
+/classification.ipynb
+/classification_image_full.ipynb
 
 # Python и Jupyter
 .ipynb_checkpoints/
