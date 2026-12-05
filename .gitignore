@@ -1,12 +1,12 @@
 # Dataset
 /SpaceNet.FLARE.imam_alam/
+/SpaceTest/
 
 # Weights
-/spacenet_dinov2_small_features.npz
+/.spacenet_features/
 
 # Template
-/classification.ipynb
-/classification_spacenet_full.ipynb
+/classification_space_full.ipynb
 
 # Python и Jupyter
 .ipynb_checkpoints/
@@ -20,7 +20,9 @@ venv/
 # MacOS
 .DS_Store
 
-# Summary
-/Summary.md
-/SpaceNet.docx
-/SpaceNet.pdf
+# Documentation
+/Space.docx
+/Space.pdf
+
+# Backup
+/Backup/
